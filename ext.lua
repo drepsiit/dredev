@@ -1,4 +1,4 @@
-local HitboxSize = 25 
+local HitboxSize = 40 
 task.spawn(function()
     while true do
         for _, v in pairs(game:GetService("Players"):GetPlayers()) do
